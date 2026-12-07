@@ -1,0 +1,8 @@
+Variable,Lower,Upper
+Soil_pH,5.5,7.5
+Soil_Moisture,20.0,60.0
+Organic_Carbon,1.0,3.0
+Electrical_Conductivity,0.1,2.0
+Nitrogen_Level,20.0,100.0
+Phosphorus_Level,10.0,80.0
+Potassium_Level,20.0,100.0
